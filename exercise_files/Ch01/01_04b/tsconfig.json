@@ -4,6 +4,7 @@
         "checkJs": true,
         "outDir": "build",
         "target": "esnext",
+        "types": ["jquery"],
         "noEmit": true
     },
     "include": ["src/**/*"]

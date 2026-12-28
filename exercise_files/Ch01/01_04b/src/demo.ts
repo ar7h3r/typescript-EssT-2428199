@@ -1,5 +1,5 @@
 class Contact {
-    id;
-    name;
-    birthDate;
+    id: number | undefined;
+    name: string | undefined;
+    birthDate: Date | undefined;
 }
